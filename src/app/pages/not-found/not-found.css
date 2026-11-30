@@ -1,0 +1,10 @@
+.nf {
+    text-align: center;
+    padding: 60px 16px;
+}
+
+.nf h2 {
+    font-size: 4rem;
+    margin: 0;
+    color: #1e3a8a;
+}

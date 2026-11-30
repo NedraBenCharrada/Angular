@@ -1,25 +1,18 @@
 import { Component } from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'app-navbar',
-  imports: [],
+  imports: [RouterLink, RouterLinkActive],
   templateUrl: './navbar.html',
   styleUrl: './navbar.css',
 })
 export class Navbar {
   links = [
-    { label: 'Accueil' },
-    { label: 'Profil' },
-    { label: 'Conférences' },
-    { label: 'Amis' },
-    { label: 'Notifications' },
-    { label: 'Admin' },
+    { label: 'Accueil', path: '/home' },
+    { label: 'Profil', path: '/profil' },
+    { label: 'Conférences', path: '/list' },
+    { label: 'Amis', path: '/amis' },
+    { label: 'Notifications', path: '/notifications' },
   ];
-
-  active = 'Accueil';
-
-  // only changes the highlighted button: no scroll, no filter
-  select(label: string): void {
-    this.active = label;
-  }
 }

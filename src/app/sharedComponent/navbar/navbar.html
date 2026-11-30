@@ -1,7 +1,7 @@
 <nav class="menu">
-    @for (link of links; track link.label) {
-    <button type="button" class="menu-btn" [class.active]="active === link.label" (click)="select(link.label)">
+    @for (link of links; track link.path) {
+    <a class="menu-btn" [routerLink]="link.path" routerLinkActive="active">
         {{ link.label }}
-    </button>
+    </a>
     }
 </nav>
