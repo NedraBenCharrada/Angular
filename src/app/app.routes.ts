@@ -6,6 +6,7 @@ import { NotFound } from './pages/not-found/not-found';
 import { UserProfile } from './sharedComponent/user-profile/user-profile';
 import { FriendsList } from './sharedComponent/friends-list/friends-list';
 import { Notifications } from './sharedComponent/notifications/notifications';
+import { Organizer } from './pages/organizers/organizers';
 
 export const routes: Routes = [
     { path: '', redirectTo: 'home', pathMatch: 'full' },
@@ -15,5 +16,6 @@ export const routes: Routes = [
     { path: 'notifications', component: Notifications },
     { path: 'list', component: ListConf },
     { path: 'conference/:id', component: DetailConference },
-    { path: '**', component: NotFound }, // always last
+    { path: "organizers", component: Organizer },
+    { path: '**', component: NotFound },
 ];

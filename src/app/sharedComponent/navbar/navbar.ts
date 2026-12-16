@@ -14,5 +14,7 @@ export class Navbar {
     { label: 'Conférences', path: '/list' },
     { label: 'Amis', path: '/amis' },
     { label: 'Notifications', path: '/notifications' },
+    { label: 'Organizers', path: '/organizers' },
+
   ];
 }

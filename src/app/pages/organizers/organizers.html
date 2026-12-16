@@ -1,0 +1,22 @@
+<h2>Organizers</h2>
+
+<table border="1" cellpadding="8">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (org of listOrganizers; track org.id) {
+        <tr>
+            <td>{{ org.id }}</td>
+            <td>{{ org.name }}</td>
+            <td>{{ org.email }}</td>
+            <td>
+                <button class="btn btn-danger" (click)="deleteOrganizer(org.id)">Delete</button>
+            </td>
+    </tbody>
+</table>
